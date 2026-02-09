@@ -1,0 +1,4 @@
+[console_scripts]
+check = docx_linter.cli:check_file
+check-dir = docx_linter.cli:check_dir
+fix = docx_linter.cli:fix_file

@@ -1,0 +1,47 @@
+rules:
+  page.size:
+    enabled: true
+    severity: error
+  page.margins:
+    enabled: true
+    severity: error
+    tolerance_cm: 0.1
+  page.header_footer:
+    enabled: true
+    severity: error
+    tolerance_cm: 0.1
+  page.columns:
+    enabled: true
+    severity: error
+    tolerance_cm: 0.1
+  text.heading:
+    enabled: true
+    severity: error
+  text.authors:
+    enabled: true
+    severity: error
+  text.organization:
+    enabled: true
+    severity: error
+  text.base:
+    enabled: true
+    severity: error
+    tolerance_cm: 0.1
+  objects.figures:
+    enabled: true
+    severity: error
+  objects.tables:
+    enabled: true
+    severity: error
+  text.references:
+    enabled: true
+    severity: error
+  text.lint:
+    enabled: true
+    severity: warn
+  text.figure_caption:
+    enabled: true
+    severity: error
+  text.figure_refs:
+    enabled: true
+    severity: error
